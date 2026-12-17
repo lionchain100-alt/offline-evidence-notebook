@@ -1,0 +1,9 @@
+{
+  "edition": "2026-01-01",
+  "mode": "practice",
+  "observations": [
+    {"attempt": 1,"stated": "Fictional teaching example: a player changed schools.","inferred": "A possible reason was playing time; this is an assumption.","unresolved": "Position and draft round were not supplied."},
+    {"attempt": 3,"stated": "No additional fictional observation is supplied here.","inferred": "An omitted fact is not automatically a negative fact.","unresolved": "Keep the unresolved fields open."}
+  ],
+  "reflection": "This invented example is not a real edition, answer or player record. Attempt two is deliberately omitted rather than fabricated."
+}
